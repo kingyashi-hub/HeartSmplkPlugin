@@ -1,0 +1,15 @@
+-proc:none
+-Xmaxerrs
+2000
+-d
+/tmp/out
+src/main/java/com/kingyashi/heartsmplkbykingyashi/Items.java
+src/main/java/com/kingyashi/heartsmplkbykingyashi/Heart.java
+src/main/java/com/kingyashi/heartsmplkbykingyashi/Events.java
+src/main/java/com/kingyashi/heartsmplkbykingyashi/Bosses.java
+src/main/java/com/kingyashi/heartsmplkbykingyashi/Msg.java
+src/main/java/com/kingyashi/heartsmplkbykingyashi/Menu.java
+src/main/java/com/kingyashi/heartsmplkbykingyashi/HeartSmp.java
+src/main/java/com/kingyashi/heartsmplkbykingyashi/Registry.java
+src/main/java/com/kingyashi/heartsmplkbykingyashi/Commands.java
+src/main/java/com/kingyashi/heartsmplkbykingyashi/Abilities.java

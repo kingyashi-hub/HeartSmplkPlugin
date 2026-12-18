@@ -1,0 +1,8 @@
+# Resource pack with the heart and core textures.
+# Upload heartsmplkbykingyashi-pack.zip somewhere with a direct download link
+# (for example the raw link of a GitHub repository) and paste the link below.
+resource-pack:
+  url: "https://raw.githubusercontent.com/kingyashi-hub/heartsmplkbykingyashi-plugin/main/heartsmplkbykingyashi-pack.zip"
+  sha1: "21f006504171b84e4a85365259d5dbafcd2fce3f"
+  required: false
+boss-respawn-minutes: 30

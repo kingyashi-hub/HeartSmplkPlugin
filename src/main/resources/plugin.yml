@@ -1,0 +1,14 @@
+name: HeartSMP
+main: com.kingyashi.heartsmplkbykingyashi.HeartSmp
+version: '${version}'
+api-version: '1.21.11'
+author: KingYashi
+description: Sixteen unique hearts, five bosses and craftable summoning cores.
+commands:
+  uh:
+    description: Heart SMP commands
+    usage: /uh info
+permissions:
+  heartsmp.admin:
+    description: Heart SMP admin commands
+    default: op
